@@ -15,4 +15,4 @@ A two-phase (Kociemba) solver for make.fun's **"Build the best Rubik's Cube solv
 
 ## Local results (practice set)
 
-Practice set score **711,462** vs the house baseline two-phase 1.0.0's **585,405** (+21.6%), average **18.9 moves** per cube, 10/10 solved, wall time ~28 s (limit 60 s), two runs byte-identical.
+Practice set score **711,462** vs the house baseline two-phase 1.0.0's **585,405** (+21.6%), average **18.9 moves** per cube, 10/10 solved, wall time ~31 s (limit 60 s), two runs byte-identical.

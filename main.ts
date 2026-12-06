@@ -628,9 +628,10 @@ function solveCube(facelets) {
   for (const M of AXIS_MATS) {
     const view = rotationView(M);
     const rotated = rotateFacelets(clean, view);
+    const rotatedState = parseFacelets(rotated);
     const variants = [
-      { state: parseFacelets(rotated), back: (s) => s.map((m) => view.faceMap[(m / 3) | 0] * 3 + (m % 3)) },
-      { state: invertState(parseFacelets(rotated)), back: (s) => invertSequence(s).map((m) => view.faceMap[(m / 3) | 0] * 3 + (m % 3)) },
+      { state: rotatedState, back: (s) => s.map((m) => view.faceMap[(m / 3) | 0] * 3 + (m % 3)) },
+      { state: invertState(rotatedState), back: (s) => invertSequence(s).map((m) => view.faceMap[(m / 3) | 0] * 3 + (m % 3)) },
     ];
     for (const v of variants) {
       if (answerLen <= MIN_LEN) break;
